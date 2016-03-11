@@ -8,7 +8,9 @@
 6. get fetch [your github url]
 7. move the new directory to rover_workspace. command "mv Swarmathon-PCC/ rover_workspace" 
 8. change directory to rover_workspace command "cd rover_workspace"
-9. compile the new code. Command "catkin_make"
+9. git submodule init
+10. git submodule update
+11. compile the new code. Command "catkin_make"
 
 # automatic mode
 
